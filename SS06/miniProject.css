@@ -1,0 +1,50 @@
+* {
+    background-color: #fff7ed;
+    font-family: cursive;
+}
+h1 {
+    background-color: #fde68a;
+    text-align: center;
+}
+.title_1 {
+    background-color: #fed7aa;
+    text-align: center;
+}
+.title_2:hover {
+    background-color: #78350f;
+    color: yellow;
+}
+a {
+    text-decoration: none;
+    background-color: #fed7aa;
+    color: #78350f;
+    font-weight: 1000;
+}
+a:hover {
+    background-color: #C2410C;
+    color: white;
+}
+ul, li {
+    background-color: white;
+}
+div {
+    background-color: white;
+}
+h2 {
+    background-color: white;
+}
+p {
+    background-color: white;
+}
+.footer {
+    background-color: #78350f;
+    color: white;
+    text-align: center;
+}
+h2, h1 {
+    color: #78350f;
+}
+.anh {
+    text-align: center;
+    background-color: #fff7ed;
+}
